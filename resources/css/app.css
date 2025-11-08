@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+@layer utilities {
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+/* AOS Animation Custom Styles */
+[data-aos] {
+    pointer-events: auto;
+}
+
+/* Custom styles */
+body {
+    @apply bg-white text-gray-900 antialiased;
+}
+
+.container-custom {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Leaflet Map Styles */
+.leaflet-container {
+    @apply rounded-lg shadow-lg;
+}
